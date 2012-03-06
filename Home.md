@@ -36,3 +36,13 @@ Known Issues
 * It may crash during shutdown
 * On some platforms a restart is required after shutdown
 * Occasionally tracks take too long to start
+
+Legal
+-----
+This product uses SPOTIFY CORE but is not endorsed, certified or otherwise approved in any way by Spotify. Spotify is the registered trade mark of the Spotify Group.
+
+Special thanks
+--------------
+Special thanks to Seeleck for the logo and skin improvements.
+
+Special thanks also for the CherryPy project, the DejaVu fonts project and the GNOME project (high contrast icons theme).
