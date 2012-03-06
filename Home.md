@@ -2,7 +2,7 @@ SPOTIMC
 =======
 Spotimc is an addon that gives you access to the spotify music service.
 
-Please note that this addon is still in alpha stage, so expect things breaking here an there. There's lots of room for improvement, so contributions are very much appreciated.
+Please note that this addon is still in alpha stage, so expect things breaking here and there. There's lots of room for improvement, so contributions are very much appreciated.
 
 It requires a Spotify premium account in order to get access to the Spotify music catalogue.
 
@@ -20,7 +20,7 @@ Current Features
 * Playlists (folders are ignored, a flat list is shown)
 * Search
 * Album & Artist album browsing
-
+* Stars can be toggled for each track
 
 Missing Features
 ----------------
@@ -28,12 +28,12 @@ Missing Features
 * No toplists
 * No Artist / Album reviews
 * No top tracks for an artist
-* Unable to sort 
-* No "add to playlist" options
+* Unable to sort lists
+* No "add to playlist" commands
 * Track seeking not supported
 
 Known Issues
 ------------
 * From time to time, some tracks end prematurely
 * It may crash during shutdown
-* On some platforms 
+* On some platforms a restart is required after shutdown
