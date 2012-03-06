@@ -1,4 +1,4 @@
-SPOTIMC
+Spotimc
 =======
 Spotimc is an addon that gives you access to the Spotify music service. It requires a Spotify premium account.
 
