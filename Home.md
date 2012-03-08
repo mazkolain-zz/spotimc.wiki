@@ -3,11 +3,16 @@ HOME
 Spotimc is an addon that gives you access to the Spotify music service. It requires a Spotify premium account.
 
 
-How it works
+Any questions? Something does not work as expected?
+---------------------------------------------------
+Please visit the FAQ. It may have the right answers for you.
+
+
+Found a bug?
 ------------
-Spotimc depends on [pyspotify-ctypes](https://github.com/mazkolain/pyspotify-ctypes) and [pyspotify-ctypes-proxy](https://github.com/mazkolain/pyspotify-ctypes-proxy).
+I'll be happy to take care of it. Just open an issue on the [issue tracker](https://github.com/mazkolain/spotimc/issues/new).
 
 
-Development resources
----------------------
-* [How to set up a development environment for Spotimc](Spotimc-Development)
+Want to improve it?
+-------------------
+Yes, it's far from perfect. Please follow the instructions to [set up a development environment for Spotimc](Spotimc-Development).
