@@ -5,7 +5,7 @@ Spotimc is an addon that gives you access to the Spotify music service. It requi
 
 Any questions? Something does not work as expected?
 ---------------------------------------------------
-Please visit the FAQ. It may have the right answers for you.
+Please visit the [FAQ](https://github.com/mazkolain/spotimc/wiki/FAQ). It may have the right answers for you.
 
 
 Found a bug?
