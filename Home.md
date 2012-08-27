@@ -15,4 +15,4 @@ I'll be happy to take care of it. Just open an issue on the [issue tracker](http
 
 Want to improve it?
 -------------------
-Yes, it's far from perfect. Please follow the instructions to [set up a development environment for Spotimc](Spotimc-Development).
+Yes, it's far from perfect. Please follow the instructions to [set up a development environment for Spotimc](https://github.com/mazkolain/spotimc/wiki/Spotimc-Development).
