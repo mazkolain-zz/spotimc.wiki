@@ -1,5 +1,5 @@
 # Donwloads
-Latest release: [1.0-beta1](https://github.com/downloads/mazkolain/spotimc/script.audio.spotimc-1.0-beta1.zip)
+Latest release: [1.0-beta2](https://github.com/downloads/mazkolain/spotimc/script.audio.spotimc-1.0-beta2.zip)
 
 ## Past releases
 
