@@ -1,6 +1,6 @@
 Please follow these steps in order to set up a development environment for Spotimc:
 
-1. Run the following command inside your XBMC userdata folder:
+1. Run the following command inside your `userdata/addons` folder:
    `git clone --recursive https://github.com/mazkolain/spotimc.git script.audio.spotimc`
    * Check [this page](http://wiki.xbmc.org/index.php?title=userdata) if you can't find your userdata folder.
    * If you previously installed Spotimc, you will need to remove that folder before the clone.
